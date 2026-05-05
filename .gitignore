@@ -1,0 +1,15 @@
+# list of files and folders that does not need to be tracked by git
+node_modules
+
+.env
+.env.local
+.env.prod
+.env.*
+
+dist
+
+# static files
+public
+public/uploads
+
+uploads
